@@ -1,6 +1,7 @@
 # Homebrew tap for Notem
 
 ```bash
+brew trust antoniofurioso/notem   # Homebrew asks you to trust third-party taps once
 brew install --cask antoniofurioso/notem/notem
 ```
 
