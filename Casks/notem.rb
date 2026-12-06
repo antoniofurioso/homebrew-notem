@@ -14,7 +14,6 @@ cask "notem" do
 
   # Notem updates itself (Notem → Check for Updates…)
   auto_updates true
-  depends_on macos: :big_sur
 
   app "Notem.app"
 
