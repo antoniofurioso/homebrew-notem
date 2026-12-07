@@ -1,6 +1,6 @@
 cask "notem" do
-  version "0.8.0"
-  sha256 "509fa23aef3ec952636dc1882efe5e36d8d4367a903509cfba4d67d50ab1f5b1"
+  version "0.9.0"
+  sha256 "87856e51a2c7e870b018b1acbc5f57760fc39e002f209c5e404ae4e494620cb1"
 
   url "https://github.com/antoniofurioso/notem/releases/download/v#{version}/Notem_#{version}_universal.dmg"
   name "Notem"
